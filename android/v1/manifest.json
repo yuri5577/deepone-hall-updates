@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "platform": "android",
+  "appId": "android.partner01",
+  "channel": "stable",
+  "kind": "sp-index",
+  "revision": 1,
+  "index": {
+    "file": "sp-c6de357c2f126b0a9612091590900809d697f79c94807299b4ea2439c7cd1128.json",
+    "sha256": "c6de357c2f126b0a9612091590900809d697f79c94807299b4ea2439c7cd1128",
+    "bytes": 179051,
+    "count": 980
+  }
+}
